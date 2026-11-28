@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-11-26",
+  "throughDate": "2026-11-27",
   "games": [
     {
       "id": "401872656",
@@ -2517,6 +2517,21 @@
       ],
       "home": "Buffalo Bills",
       "winner": "Buffalo Bills",
+      "week": 12
+    },
+    {
+      "id": "401873083",
+      "date": "2026-11-27",
+      "teams": [
+        "Pittsburgh Steelers",
+        "Denver Broncos"
+      ],
+      "scores": [
+        27,
+        5
+      ],
+      "home": "Pittsburgh Steelers",
+      "winner": "Pittsburgh Steelers",
       "week": 12
     }
   ]

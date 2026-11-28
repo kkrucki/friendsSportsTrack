@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-11-26",
+  "throughDate": "2026-11-27",
   "games": [
     {
       "id": "401909088",
@@ -3840,6 +3840,171 @@
       "scores": [
         116,
         111
+      ],
+      "home": "Portland Trail Blazers",
+      "winner": "Portland Trail Blazers",
+      "cup": "group"
+    },
+    {
+      "id": "401909326",
+      "date": "2026-11-27",
+      "teams": [
+        "New York Knicks",
+        "Miami Heat"
+      ],
+      "scores": [
+        105,
+        108
+      ],
+      "home": "New York Knicks",
+      "winner": "Miami Heat",
+      "cup": "group"
+    },
+    {
+      "id": "401909327",
+      "date": "2026-11-27",
+      "teams": [
+        "Detroit Pistons",
+        "Milwaukee Bucks"
+      ],
+      "scores": [
+        113,
+        98
+      ],
+      "home": "Detroit Pistons",
+      "winner": "Detroit Pistons",
+      "cup": "group"
+    },
+    {
+      "id": "401909328",
+      "date": "2026-11-27",
+      "teams": [
+        "Indiana Pacers",
+        "Philadelphia 76ers"
+      ],
+      "scores": [
+        87,
+        111
+      ],
+      "home": "Indiana Pacers",
+      "winner": "Philadelphia 76ers",
+      "cup": "group"
+    },
+    {
+      "id": "401909329",
+      "date": "2026-11-27",
+      "teams": [
+        "Toronto Raptors",
+        "Brooklyn Nets"
+      ],
+      "scores": [
+        124,
+        100
+      ],
+      "home": "Toronto Raptors",
+      "winner": "Toronto Raptors",
+      "cup": "group"
+    },
+    {
+      "id": "401909330",
+      "date": "2026-11-27",
+      "teams": [
+        "Boston Celtics",
+        "Atlanta Hawks"
+      ],
+      "scores": [
+        86,
+        87
+      ],
+      "home": "Boston Celtics",
+      "winner": "Atlanta Hawks",
+      "cup": "group"
+    },
+    {
+      "id": "401909331",
+      "date": "2026-11-27",
+      "teams": [
+        "Minnesota Timberwolves",
+        "Memphis Grizzlies"
+      ],
+      "scores": [
+        109,
+        114
+      ],
+      "home": "Minnesota Timberwolves",
+      "winner": "Memphis Grizzlies",
+      "cup": "group"
+    },
+    {
+      "id": "401909332",
+      "date": "2026-11-27",
+      "teams": [
+        "Phoenix Suns",
+        "Dallas Mavericks"
+      ],
+      "scores": [
+        109,
+        113
+      ],
+      "home": "Phoenix Suns",
+      "winner": "Dallas Mavericks",
+      "cup": "group"
+    },
+    {
+      "id": "401909333",
+      "date": "2026-11-27",
+      "teams": [
+        "San Antonio Spurs",
+        "Los Angeles Lakers"
+      ],
+      "scores": [
+        99,
+        96
+      ],
+      "home": "San Antonio Spurs",
+      "winner": "San Antonio Spurs",
+      "cup": "group"
+    },
+    {
+      "id": "401909334",
+      "date": "2026-11-27",
+      "teams": [
+        "Utah Jazz",
+        "Denver Nuggets"
+      ],
+      "scores": [
+        107,
+        120
+      ],
+      "home": "Utah Jazz",
+      "winner": "Denver Nuggets",
+      "cup": "group"
+    },
+    {
+      "id": "401909335",
+      "date": "2026-11-27",
+      "teams": [
+        "LA Clippers",
+        "New Orleans Pelicans"
+      ],
+      "scores": [
+        104,
+        105
+      ],
+      "home": "LA Clippers",
+      "winner": "New Orleans Pelicans",
+      "cup": "group"
+    },
+    {
+      "id": "401909336",
+      "date": "2026-11-27",
+      "teams": [
+        "Portland Trail Blazers",
+        "Golden State Warriors"
+      ],
+      "scores": [
+        116,
+        94
       ],
       "home": "Portland Trail Blazers",
       "winner": "Portland Trail Blazers",
