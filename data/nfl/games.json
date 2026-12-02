@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-11-29",
+  "throughDate": "2026-12-01",
   "games": [
     {
       "id": "401872656",
@@ -2683,6 +2683,21 @@
       ],
       "home": "Los Angeles Chargers",
       "winner": "New England Patriots",
+      "week": 12
+    },
+    {
+      "id": "401873094",
+      "date": "2026-11-30",
+      "teams": [
+        "Tampa Bay Buccaneers",
+        "Carolina Panthers"
+      ],
+      "scores": [
+        20,
+        38
+      ],
+      "home": "Tampa Bay Buccaneers",
+      "winner": "Carolina Panthers",
       "week": 12
     }
   ]
