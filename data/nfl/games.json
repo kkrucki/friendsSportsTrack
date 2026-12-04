@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-02",
+  "throughDate": "2026-12-03",
   "games": [
     {
       "id": "401872656",
@@ -2699,6 +2699,21 @@
       "home": "Tampa Bay Buccaneers",
       "winner": "Carolina Panthers",
       "week": 12
+    },
+    {
+      "id": "401873096",
+      "date": "2026-12-03",
+      "teams": [
+        "Los Angeles Rams",
+        "Kansas City Chiefs"
+      ],
+      "scores": [
+        10,
+        17
+      ],
+      "home": "Los Angeles Rams",
+      "winner": "Kansas City Chiefs",
+      "week": 13
     }
   ]
 }
