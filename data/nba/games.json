@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-03",
+  "throughDate": "2026-12-04",
   "games": [
     {
       "id": "401909088",
@@ -4625,6 +4625,36 @@
       ],
       "home": "Portland Trail Blazers",
       "winner": "Portland Trail Blazers"
+    },
+    {
+      "id": "401909450",
+      "date": "2026-12-04",
+      "teams": [
+        "Atlanta Hawks",
+        "Philadelphia 76ers"
+      ],
+      "scores": [
+        107,
+        98
+      ],
+      "home": "Atlanta Hawks",
+      "winner": "Atlanta Hawks",
+      "cup": "qf"
+    },
+    {
+      "id": "401909451",
+      "date": "2026-12-04",
+      "teams": [
+        "Dallas Mavericks",
+        "San Antonio Spurs"
+      ],
+      "scores": [
+        122,
+        129
+      ],
+      "home": "Dallas Mavericks",
+      "winner": "San Antonio Spurs",
+      "cup": "qf"
     }
   ]
 }
