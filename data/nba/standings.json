@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-05T18:21:40.903Z",
+  "updatedAt": "2026-12-06T18:08:33.534Z",
   "teams": {
     "Milwaukee Bucks": {
       "abbr": "MIL",
@@ -90,10 +90,10 @@
       "losses": 8,
       "ties": 0
     },
-    "Boston Celtics": {
-      "abbr": "BOS",
-      "short": "Celtics",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+    "Detroit Pistons": {
+      "abbr": "DET",
+      "short": "Pistons",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
       "wins": 14,
       "losses": 8,
       "ties": 0
@@ -106,12 +106,12 @@
       "losses": 7,
       "ties": 0
     },
-    "Detroit Pistons": {
-      "abbr": "DET",
-      "short": "Pistons",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-      "wins": 14,
-      "losses": 7,
+    "Boston Celtics": {
+      "abbr": "BOS",
+      "short": "Celtics",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
+      "wins": 15,
+      "losses": 8,
       "ties": 0
     },
     "Philadelphia 76ers": {
@@ -194,20 +194,20 @@
       "losses": 10,
       "ties": 0
     },
-    "Memphis Grizzlies": {
-      "abbr": "MEM",
-      "short": "Grizzlies",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
-      "wins": 15,
-      "losses": 8,
-      "ties": 0
-    },
     "Portland Trail Blazers": {
       "abbr": "POR",
       "short": "Trail Blazers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "wins": 15,
-      "losses": 7,
+      "losses": 8,
+      "ties": 0
+    },
+    "Memphis Grizzlies": {
+      "abbr": "MEM",
+      "short": "Grizzlies",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
+      "wins": 16,
+      "losses": 8,
       "ties": 0
     },
     "Minnesota Timberwolves": {

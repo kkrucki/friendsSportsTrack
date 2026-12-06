@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-04",
+  "throughDate": "2026-12-05",
   "games": [
     {
       "id": "401909088",
@@ -4654,6 +4654,36 @@
       ],
       "home": "Dallas Mavericks",
       "winner": "San Antonio Spurs",
+      "cup": "qf"
+    },
+    {
+      "id": "401909452",
+      "date": "2026-12-05",
+      "teams": [
+        "Detroit Pistons",
+        "Boston Celtics"
+      ],
+      "scores": [
+        103,
+        117
+      ],
+      "home": "Detroit Pistons",
+      "winner": "Boston Celtics",
+      "cup": "qf"
+    },
+    {
+      "id": "401909453",
+      "date": "2026-12-05",
+      "teams": [
+        "Portland Trail Blazers",
+        "Memphis Grizzlies"
+      ],
+      "scores": [
+        88,
+        102
+      ],
+      "home": "Portland Trail Blazers",
+      "winner": "Memphis Grizzlies",
       "cup": "qf"
     }
   ]
