@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-05",
+  "throughDate": "2026-12-06",
   "games": [
     {
       "id": "401909088",
@@ -4685,6 +4685,104 @@
       "home": "Portland Trail Blazers",
       "winner": "Memphis Grizzlies",
       "cup": "qf"
+    },
+    {
+      "id": "401937096",
+      "date": "2026-12-06",
+      "teams": [
+        "Houston Rockets",
+        "Phoenix Suns"
+      ],
+      "scores": [
+        121,
+        110
+      ],
+      "home": "Houston Rockets",
+      "winner": "Houston Rockets"
+    },
+    {
+      "id": "401937097",
+      "date": "2026-12-06",
+      "teams": [
+        "Utah Jazz",
+        "Milwaukee Bucks"
+      ],
+      "scores": [
+        136,
+        109
+      ],
+      "home": "Utah Jazz",
+      "winner": "Utah Jazz"
+    },
+    {
+      "id": "401937098",
+      "date": "2026-12-06",
+      "teams": [
+        "Cleveland Cavaliers",
+        "Orlando Magic"
+      ],
+      "scores": [
+        105,
+        118
+      ],
+      "home": "Cleveland Cavaliers",
+      "winner": "Orlando Magic"
+    },
+    {
+      "id": "401937099",
+      "date": "2026-12-06",
+      "teams": [
+        "New York Knicks",
+        "Washington Wizards"
+      ],
+      "scores": [
+        112,
+        115
+      ],
+      "home": "New York Knicks",
+      "winner": "Washington Wizards"
+    },
+    {
+      "id": "401937100",
+      "date": "2026-12-06",
+      "teams": [
+        "Minnesota Timberwolves",
+        "LA Clippers"
+      ],
+      "scores": [
+        105,
+        104
+      ],
+      "home": "Minnesota Timberwolves",
+      "winner": "Minnesota Timberwolves"
+    },
+    {
+      "id": "401937101",
+      "date": "2026-12-06",
+      "teams": [
+        "Oklahoma City Thunder",
+        "Los Angeles Lakers"
+      ],
+      "scores": [
+        113,
+        117
+      ],
+      "home": "Oklahoma City Thunder",
+      "winner": "Los Angeles Lakers"
+    },
+    {
+      "id": "401937102",
+      "date": "2026-12-06",
+      "teams": [
+        "Denver Nuggets",
+        "Sacramento Kings"
+      ],
+      "scores": [
+        115,
+        102
+      ],
+      "home": "Denver Nuggets",
+      "winner": "Denver Nuggets"
     }
   ]
 }

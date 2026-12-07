@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-05",
+  "throughDate": "2026-12-06",
   "games": [
     {
       "id": "401872656",
@@ -2713,6 +2713,186 @@
       ],
       "home": "Los Angeles Rams",
       "winner": "Kansas City Chiefs",
+      "week": 13
+    },
+    {
+      "id": "401873095",
+      "date": "2026-12-06",
+      "teams": [
+        "New York Giants",
+        "San Francisco 49ers"
+      ],
+      "scores": [
+        23,
+        33
+      ],
+      "home": "New York Giants",
+      "winner": "San Francisco 49ers",
+      "week": 13
+    },
+    {
+      "id": "401873097",
+      "date": "2026-12-06",
+      "teams": [
+        "Cleveland Browns",
+        "Cincinnati Bengals"
+      ],
+      "scores": [
+        27,
+        10
+      ],
+      "home": "Cleveland Browns",
+      "winner": "Cleveland Browns",
+      "week": 13
+    },
+    {
+      "id": "401873098",
+      "date": "2026-12-06",
+      "teams": [
+        "Atlanta Falcons",
+        "Detroit Lions"
+      ],
+      "scores": [
+        12,
+        20
+      ],
+      "home": "Atlanta Falcons",
+      "winner": "Detroit Lions",
+      "week": 13
+    },
+    {
+      "id": "401873099",
+      "date": "2026-12-06",
+      "teams": [
+        "New Orleans Saints",
+        "Green Bay Packers"
+      ],
+      "scores": [
+        20,
+        33
+      ],
+      "home": "New Orleans Saints",
+      "winner": "Green Bay Packers",
+      "week": 13
+    },
+    {
+      "id": "401873100",
+      "date": "2026-12-06",
+      "teams": [
+        "Chicago Bears",
+        "Jacksonville Jaguars"
+      ],
+      "scores": [
+        27,
+        9
+      ],
+      "home": "Chicago Bears",
+      "winner": "Chicago Bears",
+      "week": 13
+    },
+    {
+      "id": "401873101",
+      "date": "2026-12-06",
+      "teams": [
+        "Tampa Bay Buccaneers",
+        "Los Angeles Chargers"
+      ],
+      "scores": [
+        20,
+        12
+      ],
+      "home": "Tampa Bay Buccaneers",
+      "winner": "Tampa Bay Buccaneers",
+      "week": 13
+    },
+    {
+      "id": "401873102",
+      "date": "2026-12-06",
+      "teams": [
+        "Tennessee Titans",
+        "Washington Commanders"
+      ],
+      "scores": [
+        27,
+        20
+      ],
+      "home": "Tennessee Titans",
+      "winner": "Tennessee Titans",
+      "week": 13
+    },
+    {
+      "id": "401873103",
+      "date": "2026-12-06",
+      "teams": [
+        "Denver Broncos",
+        "Miami Dolphins"
+      ],
+      "scores": [
+        41,
+        10
+      ],
+      "home": "Denver Broncos",
+      "winner": "Denver Broncos",
+      "week": 13
+    },
+    {
+      "id": "401873104",
+      "date": "2026-12-06",
+      "teams": [
+        "Arizona Cardinals",
+        "Philadelphia Eagles"
+      ],
+      "scores": [
+        39,
+        38
+      ],
+      "home": "Arizona Cardinals",
+      "winner": "Arizona Cardinals",
+      "week": 13
+    },
+    {
+      "id": "401873105",
+      "date": "2026-12-06",
+      "teams": [
+        "New England Patriots",
+        "Buffalo Bills"
+      ],
+      "scores": [
+        26,
+        24
+      ],
+      "home": "New England Patriots",
+      "winner": "New England Patriots",
+      "week": 13
+    },
+    {
+      "id": "401873106",
+      "date": "2026-12-06",
+      "teams": [
+        "Minnesota Vikings",
+        "Carolina Panthers"
+      ],
+      "scores": [
+        30,
+        17
+      ],
+      "home": "Minnesota Vikings",
+      "winner": "Minnesota Vikings",
+      "week": 13
+    },
+    {
+      "id": "401873107",
+      "date": "2026-12-06",
+      "teams": [
+        "Pittsburgh Steelers",
+        "Houston Texans"
+      ],
+      "scores": [
+        13,
+        10
+      ],
+      "home": "Pittsburgh Steelers",
+      "winner": "Pittsburgh Steelers",
       "week": 13
     }
   ]
