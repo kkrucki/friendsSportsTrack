@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-06",
+  "throughDate": "2026-12-07",
   "games": [
     {
       "id": "401872656",
@@ -2893,6 +2893,21 @@
       ],
       "home": "Pittsburgh Steelers",
       "winner": "Pittsburgh Steelers",
+      "week": 13
+    },
+    {
+      "id": "401873108",
+      "date": "2026-12-07",
+      "teams": [
+        "Seattle Seahawks",
+        "Dallas Cowboys"
+      ],
+      "scores": [
+        36,
+        10
+      ],
+      "home": "Seattle Seahawks",
+      "winner": "Seattle Seahawks",
       "week": 13
     }
   ]
