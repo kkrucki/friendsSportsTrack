@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-07",
+  "throughDate": "2026-12-08",
   "games": [
     {
       "id": "401909088",
@@ -4839,6 +4839,36 @@
       ],
       "home": "New Orleans Pelicans",
       "winner": "Golden State Warriors"
+    },
+    {
+      "id": "401937079",
+      "date": "2026-12-08",
+      "teams": [
+        "Atlanta Hawks",
+        "Boston Celtics"
+      ],
+      "scores": [
+        97,
+        111
+      ],
+      "home": "Atlanta Hawks",
+      "winner": "Boston Celtics",
+      "cup": "sf"
+    },
+    {
+      "id": "401937080",
+      "date": "2026-12-08",
+      "teams": [
+        "Memphis Grizzlies",
+        "San Antonio Spurs"
+      ],
+      "scores": [
+        91,
+        109
+      ],
+      "home": "Memphis Grizzlies",
+      "winner": "San Antonio Spurs",
+      "cup": "sf"
     }
   ]
 }
