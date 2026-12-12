@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-09",
+  "throughDate": "2026-12-10",
   "games": [
     {
       "id": "401872656",
@@ -2909,6 +2909,21 @@
       "home": "Seattle Seahawks",
       "winner": "Seattle Seahawks",
       "week": 13
+    },
+    {
+      "id": "401873109",
+      "date": "2026-12-10",
+      "teams": [
+        "New England Patriots",
+        "Minnesota Vikings"
+      ],
+      "scores": [
+        9,
+        10
+      ],
+      "home": "New England Patriots",
+      "winner": "Minnesota Vikings",
+      "week": 14
     }
   ]
 }
