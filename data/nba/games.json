@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-10",
+  "throughDate": "2026-12-11",
   "games": [
     {
       "id": "401909088",
@@ -5052,6 +5052,21 @@
       ],
       "home": "Dallas Mavericks",
       "winner": "Dallas Mavericks"
+    },
+    {
+      "id": "401909456",
+      "date": "2026-12-11",
+      "teams": [
+        "Boston Celtics",
+        "San Antonio Spurs"
+      ],
+      "scores": [
+        94,
+        84
+      ],
+      "home": "Boston Celtics",
+      "winner": "Boston Celtics",
+      "cup": "final"
     }
   ]
 }
