@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-11",
+  "throughDate": "2026-12-12",
   "games": [
     {
       "id": "401909088",
@@ -5067,6 +5067,118 @@
       "home": "Boston Celtics",
       "winner": "Boston Celtics",
       "cup": "final"
+    },
+    {
+      "id": "401910090",
+      "date": "2026-12-12",
+      "teams": [
+        "Memphis Grizzlies",
+        "Milwaukee Bucks"
+      ],
+      "scores": [
+        136,
+        103
+      ],
+      "home": "Memphis Grizzlies",
+      "winner": "Memphis Grizzlies"
+    },
+    {
+      "id": "401910091",
+      "date": "2026-12-12",
+      "teams": [
+        "Washington Wizards",
+        "Charlotte Hornets"
+      ],
+      "scores": [
+        90,
+        96
+      ],
+      "home": "Washington Wizards",
+      "winner": "Charlotte Hornets"
+    },
+    {
+      "id": "401910092",
+      "date": "2026-12-12",
+      "teams": [
+        "Philadelphia 76ers",
+        "Orlando Magic"
+      ],
+      "scores": [
+        100,
+        118
+      ],
+      "home": "Philadelphia 76ers",
+      "winner": "Orlando Magic"
+    },
+    {
+      "id": "401910093",
+      "date": "2026-12-12",
+      "teams": [
+        "Cleveland Cavaliers",
+        "Golden State Warriors"
+      ],
+      "scores": [
+        106,
+        116
+      ],
+      "home": "Cleveland Cavaliers",
+      "winner": "Golden State Warriors"
+    },
+    {
+      "id": "401910094",
+      "date": "2026-12-12",
+      "teams": [
+        "Miami Heat",
+        "New York Knicks"
+      ],
+      "scores": [
+        104,
+        98
+      ],
+      "home": "Miami Heat",
+      "winner": "Miami Heat"
+    },
+    {
+      "id": "401910095",
+      "date": "2026-12-12",
+      "teams": [
+        "Phoenix Suns",
+        "Minnesota Timberwolves"
+      ],
+      "scores": [
+        119,
+        131
+      ],
+      "home": "Phoenix Suns",
+      "winner": "Minnesota Timberwolves"
+    },
+    {
+      "id": "401910096",
+      "date": "2026-12-12",
+      "teams": [
+        "Utah Jazz",
+        "Denver Nuggets"
+      ],
+      "scores": [
+        123,
+        137
+      ],
+      "home": "Utah Jazz",
+      "winner": "Denver Nuggets"
+    },
+    {
+      "id": "401910097",
+      "date": "2026-12-12",
+      "teams": [
+        "Portland Trail Blazers",
+        "Atlanta Hawks"
+      ],
+      "scores": [
+        114,
+        121
+      ],
+      "home": "Portland Trail Blazers",
+      "winner": "Atlanta Hawks"
     }
   ]
 }

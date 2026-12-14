@@ -1,20 +1,20 @@
 {
   "season": "2026",
-  "updatedAt": "2026-12-13T01:27:34.009Z",
+  "updatedAt": "2026-12-14T01:17:13.827Z",
   "teams": {
+    "Los Angeles Chargers": {
+      "abbr": "LAC",
+      "short": "Chargers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+      "wins": 2,
+      "losses": 11,
+      "ties": 0
+    },
     "Tennessee Titans": {
       "abbr": "TEN",
       "short": "Titans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
       "wins": 2,
-      "losses": 10,
-      "ties": 0
-    },
-    "Los Angeles Chargers": {
-      "abbr": "LAC",
-      "short": "Chargers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
-      "wins": 1,
       "losses": 11,
       "ties": 0
     },
@@ -23,7 +23,7 @@
       "short": "Dolphins",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
       "wins": 1,
-      "losses": 11,
+      "losses": 12,
       "ties": 0
     },
     "Buffalo Bills": {
@@ -38,8 +38,16 @@
       "abbr": "DEN",
       "short": "Broncos",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
+      "ties": 0
+    },
+    "Cincinnati Bengals": {
+      "abbr": "CIN",
+      "short": "Bengals",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+      "wins": 9,
+      "losses": 4,
       "ties": 0
     },
     "Kansas City Chiefs": {
@@ -47,7 +55,7 @@
       "short": "Chiefs",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
       "wins": 9,
-      "losses": 3,
+      "losses": 4,
       "ties": 0
     },
     "Jacksonville Jaguars": {
@@ -66,19 +74,11 @@
       "losses": 4,
       "ties": 0
     },
-    "Cincinnati Bengals": {
-      "abbr": "CIN",
-      "short": "Bengals",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-      "wins": 8,
-      "losses": 4,
-      "ties": 0
-    },
     "Cleveland Browns": {
       "abbr": "CLE",
       "short": "Browns",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-      "wins": 7,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },
@@ -95,7 +95,7 @@
       "short": "Texans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "Las Vegas Raiders": {
@@ -103,7 +103,7 @@
       "short": "Raiders",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
       "wins": 5,
-      "losses": 7,
+      "losses": 8,
       "ties": 0
     },
     "New York Jets": {
@@ -111,7 +111,7 @@
       "short": "Jets",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "Baltimore Ravens": {
@@ -119,15 +119,23 @@
       "short": "Ravens",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
       "wins": 4,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "Indianapolis Colts": {
       "abbr": "IND",
       "short": "Colts",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
-      "wins": 3,
+      "wins": 4,
       "losses": 9,
+      "ties": 0
+    },
+    "San Francisco 49ers": {
+      "abbr": "SF",
+      "short": "49ers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+      "wins": 12,
+      "losses": 1,
       "ties": 0
     },
     "Arizona Cardinals": {
@@ -138,20 +146,36 @@
       "losses": 9,
       "ties": 0
     },
-    "San Francisco 49ers": {
-      "abbr": "SF",
-      "short": "49ers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-      "wins": 11,
-      "losses": 1,
+    "Atlanta Falcons": {
+      "abbr": "ATL",
+      "short": "Falcons",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+      "wins": 3,
+      "losses": 10,
+      "ties": 0
+    },
+    "New Orleans Saints": {
+      "abbr": "NO",
+      "short": "Saints",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+      "wins": 3,
+      "losses": 10,
       "ties": 0
     },
     "Chicago Bears": {
       "abbr": "CHI",
       "short": "Bears",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-      "wins": 10,
+      "wins": 11,
       "losses": 2,
+      "ties": 0
+    },
+    "Detroit Lions": {
+      "abbr": "DET",
+      "short": "Lions",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+      "wins": 10,
+      "losses": 3,
       "ties": 0
     },
     "Minnesota Vikings": {
@@ -162,21 +186,13 @@
       "losses": 3,
       "ties": 0
     },
-    "Detroit Lions": {
-      "abbr": "DET",
-      "short": "Lions",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-      "wins": 9,
-      "losses": 3,
+    "Seattle Seahawks": {
+      "abbr": "SEA",
+      "short": "Seahawks",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+      "wins": 8,
+      "losses": 5,
       "ties": 0
-    },
-    "New York Giants": {
-      "abbr": "NYG",
-      "short": "Giants",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-      "wins": 7,
-      "losses": 4,
-      "ties": 1
     },
     "Green Bay Packers": {
       "abbr": "GB",
@@ -186,12 +202,20 @@
       "losses": 5,
       "ties": 0
     },
-    "Seattle Seahawks": {
-      "abbr": "SEA",
-      "short": "Seahawks",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+    "New York Giants": {
+      "abbr": "NYG",
+      "short": "Giants",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
       "wins": 7,
       "losses": 5,
+      "ties": 1
+    },
+    "Carolina Panthers": {
+      "abbr": "CAR",
+      "short": "Panthers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+      "wins": 7,
+      "losses": 6,
       "ties": 0
     },
     "Los Angeles Rams": {
@@ -199,14 +223,6 @@
       "short": "Rams",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
       "wins": 7,
-      "losses": 5,
-      "ties": 0
-    },
-    "Carolina Panthers": {
-      "abbr": "CAR",
-      "short": "Panthers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-      "wins": 6,
       "losses": 6,
       "ties": 0
     },
@@ -214,9 +230,17 @@
       "abbr": "WSH",
       "short": "Commanders",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-      "wins": 5,
+      "wins": 6,
       "losses": 6,
       "ties": 1
+    },
+    "Tampa Bay Buccaneers": {
+      "abbr": "TB",
+      "short": "Buccaneers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+      "wins": 5,
+      "losses": 8,
+      "ties": 0
     },
     "Dallas Cowboys": {
       "abbr": "DAL",
@@ -226,35 +250,11 @@
       "losses": 8,
       "ties": 0
     },
-    "Tampa Bay Buccaneers": {
-      "abbr": "TB",
-      "short": "Buccaneers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
-      "wins": 4,
-      "losses": 8,
-      "ties": 0
-    },
     "Philadelphia Eagles": {
       "abbr": "PHI",
       "short": "Eagles",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
       "wins": 4,
-      "losses": 8,
-      "ties": 0
-    },
-    "Atlanta Falcons": {
-      "abbr": "ATL",
-      "short": "Falcons",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-      "wins": 3,
-      "losses": 9,
-      "ties": 0
-    },
-    "New Orleans Saints": {
-      "abbr": "NO",
-      "short": "Saints",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
-      "wins": 3,
       "losses": 9,
       "ties": 0
     }
