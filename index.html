@@ -124,6 +124,8 @@
     .rec .w { color: var(--win); }
     .rec .l { color: var(--loss); }
     .rec .t { color: var(--muted); }
+    .holiday { margin-left: 5px; }
+    .champ { font-style: normal; margin-left: 5px; }
     .teams .cup { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
     .chart-card { padding: 16px; }
@@ -207,10 +209,10 @@
   </main>
 
   <script type="module">
-    import { LEAGUES as ESPN_PATHS, etDate, addDays, fetchGames, mergeGames, recordsFromGames, pointsFor, countsInRecord } from "./lib/espn.js";
+    import { LEAGUES as ESPN_PATHS, etDate, addDays, fetchGames, mergeGames, recordsFromGames, pointsFor, countsInRecord, HOLIDAYS, holidayOf, cupGroupWinners, GROUP_WIN_POINTS } from "./lib/espn.js";
 
     const LEAGUES = {
-      nba: { label: "NBA", emoji: "🏀", note: "NBA Cup wins: 2 pts (QF 3, SF 4, final 5)", results: "date" },
+      nba: { label: "NBA", emoji: "🏀", note: "NBA Cup: +1 for winning a group; knockout wins (QF, SF, final) 2 pts", results: "date" },
       nfl: { label: "NFL", emoji: "🏈", results: "week" },
     };
 
@@ -221,6 +223,8 @@
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
     const recText = (w, l, t) => `${w}–${l}${t ? `–${t}` : ""}`;
     const record = (w, l, t) => `<span class="w">${w}</span>–<span class="l">${l}</span>${t ? `–<span class="t">${t}</span>` : ""}`;
+    // 🦃 / 🎅 after a team that won on a holiday; keys are HOLIDAYS keys from lib/espn.js.
+    const holidayBadges = (keys) => keys.map((k) => `<span class="holiday" title="${HOLIDAYS[k].label}" aria-label="${HOLIDAYS[k].label}">${HOLIDAYS[k].emoji}</span>`).join("");
     const pct = (w, l, t) => (w + l + t ? ((w + t / 2) / (w + l + t)).toFixed(3).replace(/^0/, "") : ".000");
 
     const SVG_TAGS = new Set(["g", "line", "path", "circle", "rect", "text", "tspan"]);
@@ -271,19 +275,33 @@
       // Records come from game results so everything shows the same "through yesterday" snapshot;
       // standings.json supplies logos (and records only if games.json is missing).
       const records = games ? recordsFromGames(games.games) : null;
+      const CUP_ZEROS = { cupWins: 0, groupTitles: 0, qfWins: 0, sfWins: 0, finalWins: 0 };
       const teamRecord = (t) => (records
-        ? { wins: 0, losses: 0, ties: 0, cupWins: 0, points: 0, ...records[t] }
-        : { cupWins: 0, ...standings.teams[t], points: standings.teams[t]?.wins ?? 0 });
+        ? { wins: 0, losses: 0, ties: 0, ...CUP_ZEROS, points: 0, holidayWins: [], ...records[t] }
+        : { ...CUP_ZEROS, holidayWins: [], ...standings.teams[t], points: standings.teams[t]?.wins ?? 0 });
 
-      // One point per win (two for an NBA Cup win); ties broken by fewer losses.
+      // One point per win (two for an NBA Cup knockout win, plus one for winning a Cup group); ties broken by fewer losses.
       const owners = Object.entries(picks).map(([name, teamNames]) => {
         const teams = teamNames
           .map((t) => ({ name: t, wins: 0, losses: 0, ties: 0, ...standings.teams[t], ...teamRecord(t) }))
           .sort((a, b) => b.points - a.points || a.losses - b.losses || a.name.localeCompare(b.name));
         const sum = (key) => teams.reduce((n, t) => n + t[key], 0);
-        return { name, teams, wins: sum("wins"), losses: sum("losses"), ties: sum("ties"), cupWins: sum("cupWins"), points: sum("points") };
+        const cupChampion = teams.find((t) => t.cupChampion)?.name; // their team won the NBA Cup final
+        return { name, teams, wins: sum("wins"), losses: sum("losses"), ties: sum("ties"), groupTitles: sum("groupTitles"), qfWins: sum("qfWins"), sfWins: sum("sfWins"), finalWins: sum("finalWins"), points: sum("points"), cupChampion };
       }).sort((a, b) => b.points - a.points || a.losses - b.losses);
-      const cupNote = (n) => (n ? ` · ${n} Cup ${n === 1 ? "win" : "wins"}` : "");
+      const champBadge = (o) => (o.cupChampion
+        ? `<i class="champ" title="NBA Cup champion: ${esc(o.cupChampion)}" aria-label="NBA Cup champion: ${esc(o.cupChampion)}">🏆</i>`
+        : "");
+      // Under each name: Cup groups won and knockout wins, e.g. " · Cup wins: 2 groups, 1 QF, 1 SF, final".
+      const cupNote = (o) => {
+        const parts = [
+          o.groupTitles && `${o.groupTitles} ${o.groupTitles === 1 ? "group" : "groups"}`,
+          o.qfWins && `${o.qfWins} QF`,
+          o.sfWins && `${o.sfWins} SF`,
+          o.finalWins && "final",
+        ].filter(Boolean);
+        return parts.length ? ` · Cup wins: ${parts.join(", ")}` : "";
+      };
 
       const hasGames = !!games?.games.length;
       const h2h = hasGames ? headToHead(picks, games) : null;
@@ -303,8 +321,8 @@
           <li class="${rank === 1 ? "leader" : ""}">
             <div class="rank">${rank}</div>
             <div>
-              <div class="name">${esc(o.name)}${rank === 1 ? " 🔥" : ""}</div>
-              <div class="meta">${recText(o.wins, o.losses, o.ties)} · ${pct(o.wins, o.losses, o.ties)}${cupNote(o.cupWins)}</div>
+              <div class="name">${esc(o.name)}${champBadge(o)}${rank === 1 ? " 🔥" : ""}</div>
+              <div class="meta">${recText(o.wins, o.losses, o.ties)} · ${pct(o.wins, o.losses, o.ties)}${cupNote(o)}</div>
               <div class="bar"><span style="width:${(o.points / maxPoints) * 100}%"></span></div>
               ${vsLine(o.name)}
             </div>
@@ -314,13 +332,13 @@
 
       document.getElementById("owners").innerHTML = owners.map((o) => `
         <section class="owner card">
-          <h3>${esc(o.name)} <span>${o.points} pts · ${recText(o.wins, o.losses, o.ties)}</span></h3>
+          <h3><b>${esc(o.name)}${champBadge(o)}</b> <span>${o.points} pts · ${recText(o.wins, o.losses, o.ties)}</span></h3>
           <ul class="teams">
             ${o.teams.map((t) => `
               <li>
                 ${t.logo ? `<img src="${esc(t.logo)}" alt="" loading="lazy">` : ""}
-                <span class="team">${esc(t.name)}</span>
-                ${t.cupWins ? `<span class="cup" title="NBA Cup wins (2 points in group play, 3 QF, 4 SF, 5 final)">🏆 ${t.cupWins}</span>` : ""}
+                <span class="team">${esc(t.name)}${holidayBadges(t.holidayWins)}</span>
+                ${t.cupWins ? `<span class="cup" title="NBA Cup wins (1 point in group play, 2 in QF, SF and final)${t.groupTitles ? `; won its group: +${GROUP_WIN_POINTS}` : ""}">🏆 ${t.cupWins}</span>` : ""}
                 <span class="rec">${record(t.wins, t.losses, t.ties)}</span>
               </li>`).join("")}
           </ul>
@@ -356,6 +374,10 @@
         tally[owner].p += pointsFor(g, team);
       }
     }
+    // The NBA Cup group-winner bonus, counted on the day the group finished.
+    function addGroupWin(tally, { team }, ownerOf) {
+      if (ownerOf[team]) tally[ownerOf[team]].p += GROUP_WIN_POINTS;
+    }
 
     // Scores for one day (NBA) or one week (NFL), each team tagged with a dot in its owner's
     // chart color plus their name, and the points the win earned.
@@ -371,28 +393,39 @@
       const select = document.getElementById("day");
       select.innerHTML = keys.map((k) => `<option value="${esc(k)}">${esc(label(k))}</option>`).join("");
 
+      const groupWins = cupGroupWinners(games.games);
+
       const dot = (owner) => `<i class="owner-dot" style="background:${colorOf[owner]}"></i>`;
-      const side = (g, i) => {
-        const team = g.teams[i], owner = ownerOf[team], info = standings.teams[team] ?? {};
-        const gain = pointsFor(g, team);
+      const row = ({ team, win, gain, badges = "", score = "" }) => {
+        const owner = ownerOf[team], info = standings.teams[team] ?? {};
         return `
-          <div class="side${g.winner === team ? " win" : ""}">
+          <div class="side${win ? " win" : ""}">
             ${info.logo ? `<img src="${esc(info.logo)}" alt="" loading="lazy">` : "<span></span>"}
-            <span class="team">${esc(info.short ?? team)}</span>
+            <span class="team">${esc(info.short ?? team)}${badges}</span>
             <span class="tag">${owner ? `${dot(owner)}${esc(owner)}${gain ? `<span class="gain">+${gain}</span>` : ""}` : ""}</span>
-            <span class="score">${g.scores?.[i] ?? ""}</span>
+            <span class="score">${score}</span>
           </div>`;
+      };
+      const side = (g, i) => {
+        const team = g.teams[i], win = g.winner === team;
+        return row({ team, win, gain: pointsFor(g, team), badges: win && holidayOf(g) ? holidayBadges([holidayOf(g)]) : "", score: g.scores?.[i] ?? "" });
       };
 
       const show = (key) => {
         const shown = groups.get(key);
         const tally = newTally(picks);
+        const shownGroupWins = groupWins.filter((w) => keyOf(w.game) === key);
         for (const g of shown) addGame(tally, g, ownerOf);
+        for (const w of shownGroupWins) addGroupWin(tally, w, ownerOf);
         document.getElementById("day-summary").innerHTML = Object.entries(tally)
           .sort(([, a], [, b]) => b.p - a.p || a.l - b.l)
           .map(([n, r]) => `<span>${dot(n)}<b>${esc(n)} +${r.p}</b> ${recText(r.w, r.l, r.t)}</span>`)
           .join("");
-        document.getElementById("games").innerHTML = shown.map((g) => {
+        document.getElementById("games").innerHTML = shownGroupWins.map((w) => `
+            <div class="game card">
+              <div class="game-meta"><span>Group play finished</span><span>NBA Cup · Group winner</span></div>
+              ${row({ team: w.team, win: true, gain: GROUP_WIN_POINTS })}
+            </div>`).join("") + shown.map((g) => {
           const away = g.teams.findIndex((t) => t !== g.home); // away team on top
           const status = [by === "week" && fmtLongDay(g.date), g.detail ?? "Final"].filter(Boolean).join(" · ");
           return `
@@ -539,9 +572,11 @@
       const days = [];
       for (let d = games.games[0].date; d <= games.throughDate; d = addDays(d, 1)) days.push(d);
       const tally = newTally(picks);
+      const groupWins = cupGroupWinners(games.games);
       let gi = 0;
       for (const day of days) {
         for (; gi < games.games.length && games.games[gi].date === day; gi++) addGame(tally, games.games[gi], ownerOf);
+        for (const w of groupWins) if (w.game.date === day) addGroupWin(tally, w, ownerOf);
         for (const s of series) for (const k of ["p", "w", "l", "t"]) s[k].push(tally[s.name][k]);
       }
 
