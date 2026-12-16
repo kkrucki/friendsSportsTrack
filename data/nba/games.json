@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-14",
+  "throughDate": "2026-12-15",
   "games": [
     {
       "id": "401909088",
@@ -5418,6 +5418,34 @@
       ],
       "home": "Los Angeles Lakers",
       "winner": "Los Angeles Lakers"
+    },
+    {
+      "id": "401910115",
+      "date": "2026-12-15",
+      "teams": [
+        "Cleveland Cavaliers",
+        "San Antonio Spurs"
+      ],
+      "scores": [
+        113,
+        117
+      ],
+      "home": "Cleveland Cavaliers",
+      "winner": "San Antonio Spurs"
+    },
+    {
+      "id": "401910116",
+      "date": "2026-12-15",
+      "teams": [
+        "Portland Trail Blazers",
+        "Denver Nuggets"
+      ],
+      "scores": [
+        111,
+        120
+      ],
+      "home": "Portland Trail Blazers",
+      "winner": "Denver Nuggets"
     }
   ]
 }
