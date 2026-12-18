@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-17T15:59:39.427Z",
+  "updatedAt": "2026-12-18T15:55:06.540Z",
   "teams": {
     "Milwaukee Bucks": {
       "abbr": "MIL",
@@ -50,18 +50,18 @@
       "losses": 16,
       "ties": 0
     },
-    "Chicago Bulls": {
-      "abbr": "CHI",
-      "short": "Bulls",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
-      "wins": 11,
-      "losses": 15,
-      "ties": 0
-    },
     "Indiana Pacers": {
       "abbr": "IND",
       "short": "Pacers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
+      "wins": 11,
+      "losses": 16,
+      "ties": 0
+    },
+    "Chicago Bulls": {
+      "abbr": "CHI",
+      "short": "Bulls",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/chi.png",
       "wins": 11,
       "losses": 15,
       "ties": 0
@@ -94,7 +94,7 @@
       "abbr": "ATL",
       "short": "Hawks",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
-      "wins": 15,
+      "wins": 16,
       "losses": 10,
       "ties": 0
     },
@@ -110,7 +110,7 @@
       "abbr": "PHI",
       "short": "76ers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-      "wins": 18,
+      "wins": 19,
       "losses": 9,
       "ties": 0
     },
@@ -183,14 +183,6 @@
       "short": "Nuggets",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "wins": 14,
-      "losses": 10,
-      "ties": 0
-    },
-    "Portland Trail Blazers": {
-      "abbr": "POR",
-      "short": "Trail Blazers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
-      "wins": 15,
       "losses": 11,
       "ties": 0
     },
@@ -199,7 +191,15 @@
       "short": "Mavericks",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/dal.png",
       "wins": 15,
-      "losses": 10,
+      "losses": 11,
+      "ties": 0
+    },
+    "Portland Trail Blazers": {
+      "abbr": "POR",
+      "short": "Trail Blazers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+      "wins": 16,
+      "losses": 11,
       "ties": 0
     },
     "Memphis Grizzlies": {

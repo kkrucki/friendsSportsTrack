@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-16",
+  "throughDate": "2026-12-17",
   "games": [
     {
       "id": "401872656",
@@ -3135,6 +3135,21 @@
       "home": "Jacksonville Jaguars",
       "winner": "Jacksonville Jaguars",
       "week": 14
+    },
+    {
+      "id": "401873124",
+      "date": "2026-12-17",
+      "teams": [
+        "Los Angeles Chargers",
+        "San Francisco 49ers"
+      ],
+      "scores": [
+        21,
+        31
+      ],
+      "home": "Los Angeles Chargers",
+      "winner": "San Francisco 49ers",
+      "week": 15
     }
   ]
 }
