@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-17",
+  "throughDate": "2026-12-18",
   "games": [
     {
       "id": "401909088",
@@ -5670,6 +5670,174 @@
       ],
       "home": "Denver Nuggets",
       "winner": "Atlanta Hawks"
+    },
+    {
+      "id": "401910133",
+      "date": "2026-12-18",
+      "teams": [
+        "Charlotte Hornets",
+        "Oklahoma City Thunder"
+      ],
+      "scores": [
+        121,
+        109
+      ],
+      "home": "Charlotte Hornets",
+      "winner": "Charlotte Hornets"
+    },
+    {
+      "id": "401910134",
+      "date": "2026-12-18",
+      "teams": [
+        "Miami Heat",
+        "LA Clippers"
+      ],
+      "scores": [
+        117,
+        106
+      ],
+      "home": "Miami Heat",
+      "winner": "Miami Heat"
+    },
+    {
+      "id": "401910135",
+      "date": "2026-12-18",
+      "teams": [
+        "Washington Wizards",
+        "New York Knicks"
+      ],
+      "scores": [
+        108,
+        105
+      ],
+      "home": "Washington Wizards",
+      "winner": "Washington Wizards"
+    },
+    {
+      "id": "401910136",
+      "date": "2026-12-18",
+      "teams": [
+        "Boston Celtics",
+        "Utah Jazz"
+      ],
+      "scores": [
+        144,
+        129
+      ],
+      "home": "Boston Celtics",
+      "winner": "Boston Celtics"
+    },
+    {
+      "id": "401910137",
+      "date": "2026-12-18",
+      "teams": [
+        "Brooklyn Nets",
+        "Orlando Magic"
+      ],
+      "scores": [
+        97,
+        101
+      ],
+      "home": "Brooklyn Nets",
+      "winner": "Orlando Magic"
+    },
+    {
+      "id": "401910138",
+      "date": "2026-12-18",
+      "teams": [
+        "Detroit Pistons",
+        "Cleveland Cavaliers"
+      ],
+      "scores": [
+        118,
+        109
+      ],
+      "home": "Detroit Pistons",
+      "winner": "Detroit Pistons"
+    },
+    {
+      "id": "401910139",
+      "date": "2026-12-18",
+      "teams": [
+        "Toronto Raptors",
+        "Golden State Warriors"
+      ],
+      "scores": [
+        115,
+        112
+      ],
+      "home": "Toronto Raptors",
+      "winner": "Toronto Raptors"
+    },
+    {
+      "id": "401910140",
+      "date": "2026-12-18",
+      "teams": [
+        "Memphis Grizzlies",
+        "Houston Rockets"
+      ],
+      "scores": [
+        104,
+        131
+      ],
+      "home": "Memphis Grizzlies",
+      "winner": "Houston Rockets"
+    },
+    {
+      "id": "401910141",
+      "date": "2026-12-18",
+      "teams": [
+        "Milwaukee Bucks",
+        "Phoenix Suns"
+      ],
+      "scores": [
+        113,
+        119
+      ],
+      "home": "Milwaukee Bucks",
+      "winner": "Phoenix Suns"
+    },
+    {
+      "id": "401910142",
+      "date": "2026-12-18",
+      "teams": [
+        "Minnesota Timberwolves",
+        "Los Angeles Lakers"
+      ],
+      "scores": [
+        116,
+        131
+      ],
+      "home": "Minnesota Timberwolves",
+      "winner": "Los Angeles Lakers"
+    },
+    {
+      "id": "401910143",
+      "date": "2026-12-18",
+      "teams": [
+        "New Orleans Pelicans",
+        "Sacramento Kings"
+      ],
+      "scores": [
+        112,
+        123
+      ],
+      "home": "New Orleans Pelicans",
+      "winner": "Sacramento Kings"
+    },
+    {
+      "id": "401910144",
+      "date": "2026-12-18",
+      "teams": [
+        "San Antonio Spurs",
+        "Chicago Bulls"
+      ],
+      "scores": [
+        107,
+        111
+      ],
+      "home": "San Antonio Spurs",
+      "winner": "Chicago Bulls"
     }
   ]
 }
