@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-18",
+  "throughDate": "2026-12-19",
   "games": [
     {
       "id": "401872656",
@@ -3149,6 +3149,36 @@
       ],
       "home": "Los Angeles Chargers",
       "winner": "San Francisco 49ers",
+      "week": 15
+    },
+    {
+      "id": "401873125",
+      "date": "2026-12-19",
+      "teams": [
+        "Philadelphia Eagles",
+        "Seattle Seahawks"
+      ],
+      "scores": [
+        17,
+        25
+      ],
+      "home": "Philadelphia Eagles",
+      "winner": "Seattle Seahawks",
+      "week": 15
+    },
+    {
+      "id": "401873126",
+      "date": "2026-12-19",
+      "teams": [
+        "Buffalo Bills",
+        "Chicago Bears"
+      ],
+      "scores": [
+        34,
+        28
+      ],
+      "home": "Buffalo Bills",
+      "winner": "Buffalo Bills",
       "week": 15
     }
   ]

@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-18",
+  "throughDate": "2026-12-19",
   "games": [
     {
       "id": "401909088",
@@ -5838,6 +5838,63 @@
       ],
       "home": "San Antonio Spurs",
       "winner": "Chicago Bulls"
+    },
+    {
+      "id": "401910145",
+      "date": "2026-12-19",
+      "teams": [
+        "Charlotte Hornets",
+        "Portland Trail Blazers"
+      ],
+      "scores": [
+        108,
+        119
+      ],
+      "home": "Charlotte Hornets",
+      "winner": "Portland Trail Blazers",
+      "detail": "Final/OT"
+    },
+    {
+      "id": "401910146",
+      "date": "2026-12-19",
+      "teams": [
+        "Atlanta Hawks",
+        "Orlando Magic"
+      ],
+      "scores": [
+        99,
+        91
+      ],
+      "home": "Atlanta Hawks",
+      "winner": "Atlanta Hawks"
+    },
+    {
+      "id": "401910147",
+      "date": "2026-12-19",
+      "teams": [
+        "Dallas Mavericks",
+        "Chicago Bulls"
+      ],
+      "scores": [
+        128,
+        107
+      ],
+      "home": "Dallas Mavericks",
+      "winner": "Dallas Mavericks"
+    },
+    {
+      "id": "401910148",
+      "date": "2026-12-19",
+      "teams": [
+        "Denver Nuggets",
+        "Los Angeles Lakers"
+      ],
+      "scores": [
+        106,
+        114
+      ],
+      "home": "Denver Nuggets",
+      "winner": "Los Angeles Lakers"
     }
   ]
 }

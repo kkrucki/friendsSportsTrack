@@ -1,7 +1,15 @@
 {
   "season": "2026",
-  "updatedAt": "2026-12-19T15:08:06.561Z",
+  "updatedAt": "2026-12-20T15:24:40.977Z",
   "teams": {
+    "Buffalo Bills": {
+      "abbr": "BUF",
+      "short": "Bills",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+      "wins": 12,
+      "losses": 2,
+      "ties": 0
+    },
     "Tennessee Titans": {
       "abbr": "TEN",
       "short": "Titans",
@@ -24,14 +32,6 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
       "wins": 1,
       "losses": 12,
-      "ties": 0
-    },
-    "Buffalo Bills": {
-      "abbr": "BUF",
-      "short": "Bills",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-      "wins": 11,
-      "losses": 2,
       "ties": 0
     },
     "Denver Broncos": {
@@ -146,6 +146,14 @@
       "losses": 9,
       "ties": 0
     },
+    "Philadelphia Eagles": {
+      "abbr": "PHI",
+      "short": "Eagles",
+      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+      "wins": 4,
+      "losses": 10,
+      "ties": 0
+    },
     "Atlanta Falcons": {
       "abbr": "ATL",
       "short": "Falcons",
@@ -167,7 +175,7 @@
       "short": "Bears",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     "Detroit Lions": {
@@ -190,7 +198,7 @@
       "abbr": "SEA",
       "short": "Seahawks",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-      "wins": 8,
+      "wins": 9,
       "losses": 5,
       "ties": 0
     },
@@ -248,14 +256,6 @@
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
       "wins": 5,
       "losses": 8,
-      "ties": 0
-    },
-    "Philadelphia Eagles": {
-      "abbr": "PHI",
-      "short": "Eagles",
-      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
-      "wins": 4,
-      "losses": 9,
       "ties": 0
     }
   }
