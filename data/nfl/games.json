@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-23",
+  "throughDate": "2026-12-24",
   "games": [
     {
       "id": "401872656",
@@ -3376,6 +3376,21 @@
       "home": "Kansas City Chiefs",
       "winner": "New England Patriots",
       "week": 15
+    },
+    {
+      "id": "401873140",
+      "date": "2026-12-24",
+      "teams": [
+        "Philadelphia Eagles",
+        "Houston Texans"
+      ],
+      "scores": [
+        13,
+        17
+      ],
+      "home": "Philadelphia Eagles",
+      "winner": "Houston Texans",
+      "week": 16
     }
   ]
 }

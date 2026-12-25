@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "updatedAt": "2026-12-24T16:46:08.557Z",
+  "updatedAt": "2026-12-25T16:47:09.869Z",
   "teams": {
     "Buffalo Bills": {
       "abbr": "BUF",
@@ -22,7 +22,7 @@
       "abbr": "HOU",
       "short": "Texans",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-      "wins": 5,
+      "wins": 6,
       "losses": 9,
       "ties": 0
     },
@@ -191,7 +191,7 @@
       "short": "Eagles",
       "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
       "wins": 4,
-      "losses": 10,
+      "losses": 11,
       "ties": 0
     },
     "Chicago Bears": {
