@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-24",
+  "throughDate": "2026-12-25",
   "games": [
     {
       "id": "401909088",
@@ -6428,6 +6428,76 @@
       ],
       "home": "LA Clippers",
       "winner": "LA Clippers"
+    },
+    {
+      "id": "401909097",
+      "date": "2026-12-25",
+      "teams": [
+        "New York Knicks",
+        "San Antonio Spurs"
+      ],
+      "scores": [
+        91,
+        93
+      ],
+      "home": "New York Knicks",
+      "winner": "San Antonio Spurs"
+    },
+    {
+      "id": "401909098",
+      "date": "2026-12-25",
+      "teams": [
+        "Boston Celtics",
+        "Miami Heat"
+      ],
+      "scores": [
+        131,
+        85
+      ],
+      "home": "Boston Celtics",
+      "winner": "Boston Celtics"
+    },
+    {
+      "id": "401909099",
+      "date": "2026-12-25",
+      "teams": [
+        "Los Angeles Lakers",
+        "Philadelphia 76ers"
+      ],
+      "scores": [
+        104,
+        126
+      ],
+      "home": "Los Angeles Lakers",
+      "winner": "Philadelphia 76ers"
+    },
+    {
+      "id": "401909100",
+      "date": "2026-12-25",
+      "teams": [
+        "Minnesota Timberwolves",
+        "Oklahoma City Thunder"
+      ],
+      "scores": [
+        107,
+        114
+      ],
+      "home": "Minnesota Timberwolves",
+      "winner": "Oklahoma City Thunder"
+    },
+    {
+      "id": "401909101",
+      "date": "2026-12-25",
+      "teams": [
+        "Golden State Warriors",
+        "Denver Nuggets"
+      ],
+      "scores": [
+        108,
+        116
+      ],
+      "home": "Golden State Warriors",
+      "winner": "Denver Nuggets"
     }
   ]
 }
