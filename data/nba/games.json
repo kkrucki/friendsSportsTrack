@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-25",
+  "throughDate": "2026-12-26",
   "games": [
     {
       "id": "401909088",
@@ -6498,6 +6498,118 @@
       ],
       "home": "Golden State Warriors",
       "winner": "Denver Nuggets"
+    },
+    {
+      "id": "401910187",
+      "date": "2026-12-26",
+      "teams": [
+        "Washington Wizards",
+        "Portland Trail Blazers"
+      ],
+      "scores": [
+        123,
+        113
+      ],
+      "home": "Washington Wizards",
+      "winner": "Washington Wizards"
+    },
+    {
+      "id": "401910188",
+      "date": "2026-12-26",
+      "teams": [
+        "Atlanta Hawks",
+        "Charlotte Hornets"
+      ],
+      "scores": [
+        107,
+        111
+      ],
+      "home": "Atlanta Hawks",
+      "winner": "Charlotte Hornets"
+    },
+    {
+      "id": "401910189",
+      "date": "2026-12-26",
+      "teams": [
+        "Utah Jazz",
+        "Indiana Pacers"
+      ],
+      "scores": [
+        114,
+        118
+      ],
+      "home": "Utah Jazz",
+      "winner": "Indiana Pacers"
+    },
+    {
+      "id": "401910190",
+      "date": "2026-12-26",
+      "teams": [
+        "Brooklyn Nets",
+        "New Orleans Pelicans"
+      ],
+      "scores": [
+        113,
+        110
+      ],
+      "home": "Brooklyn Nets",
+      "winner": "Brooklyn Nets"
+    },
+    {
+      "id": "401910191",
+      "date": "2026-12-26",
+      "teams": [
+        "Orlando Magic",
+        "Toronto Raptors"
+      ],
+      "scores": [
+        94,
+        84
+      ],
+      "home": "Orlando Magic",
+      "winner": "Orlando Magic"
+    },
+    {
+      "id": "401910192",
+      "date": "2026-12-26",
+      "teams": [
+        "Chicago Bulls",
+        "Detroit Pistons"
+      ],
+      "scores": [
+        106,
+        115
+      ],
+      "home": "Chicago Bulls",
+      "winner": "Detroit Pistons"
+    },
+    {
+      "id": "401910193",
+      "date": "2026-12-26",
+      "teams": [
+        "Dallas Mavericks",
+        "Phoenix Suns"
+      ],
+      "scores": [
+        117,
+        109
+      ],
+      "home": "Dallas Mavericks",
+      "winner": "Dallas Mavericks"
+    },
+    {
+      "id": "401910194",
+      "date": "2026-12-26",
+      "teams": [
+        "LA Clippers",
+        "Memphis Grizzlies"
+      ],
+      "scores": [
+        100,
+        122
+      ],
+      "home": "LA Clippers",
+      "winner": "Memphis Grizzlies"
     }
   ]
 }

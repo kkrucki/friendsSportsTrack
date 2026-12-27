@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-25",
+  "throughDate": "2026-12-26",
   "games": [
     {
       "id": "401872656",
@@ -3435,6 +3435,36 @@
       ],
       "home": "Seattle Seahawks",
       "winner": "Seattle Seahawks",
+      "week": 16
+    },
+    {
+      "id": "401873145",
+      "date": "2026-12-26",
+      "teams": [
+        "Indianapolis Colts",
+        "Cincinnati Bengals"
+      ],
+      "scores": [
+        23,
+        41
+      ],
+      "home": "Indianapolis Colts",
+      "winner": "Cincinnati Bengals",
+      "week": 16
+    },
+    {
+      "id": "401873147",
+      "date": "2026-12-26",
+      "teams": [
+        "Minnesota Vikings",
+        "Washington Commanders"
+      ],
+      "scores": [
+        10,
+        17
+      ],
+      "home": "Minnesota Vikings",
+      "winner": "Washington Commanders",
       "week": 16
     }
   ]
