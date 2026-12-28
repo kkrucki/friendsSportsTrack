@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-26",
+  "throughDate": "2026-12-27",
   "games": [
     {
       "id": "401872656",
@@ -3465,6 +3465,142 @@
       ],
       "home": "Minnesota Vikings",
       "winner": "Washington Commanders",
+      "week": 16
+    },
+    {
+      "id": "401873144",
+      "date": "2026-12-27",
+      "teams": [
+        "Pittsburgh Steelers",
+        "Carolina Panthers"
+      ],
+      "scores": [
+        6,
+        16
+      ],
+      "home": "Pittsburgh Steelers",
+      "winner": "Carolina Panthers",
+      "week": 16
+    },
+    {
+      "id": "401873146",
+      "date": "2026-12-27",
+      "teams": [
+        "Atlanta Falcons",
+        "Tampa Bay Buccaneers"
+      ],
+      "scores": [
+        9,
+        26
+      ],
+      "home": "Atlanta Falcons",
+      "winner": "Tampa Bay Buccaneers",
+      "week": 16
+    },
+    {
+      "id": "401873148",
+      "date": "2026-12-27",
+      "teams": [
+        "New Orleans Saints",
+        "Arizona Cardinals"
+      ],
+      "scores": [
+        41,
+        16
+      ],
+      "home": "New Orleans Saints",
+      "winner": "New Orleans Saints",
+      "week": 16
+    },
+    {
+      "id": "401873149",
+      "date": "2026-12-27",
+      "teams": [
+        "Baltimore Ravens",
+        "Cleveland Browns"
+      ],
+      "scores": [
+        23,
+        20
+      ],
+      "home": "Baltimore Ravens",
+      "winner": "Baltimore Ravens",
+      "week": 16,
+      "detail": "Final/OT"
+    },
+    {
+      "id": "401873150",
+      "date": "2026-12-27",
+      "teams": [
+        "Miami Dolphins",
+        "Los Angeles Chargers"
+      ],
+      "scores": [
+        20,
+        22
+      ],
+      "home": "Miami Dolphins",
+      "winner": "Los Angeles Chargers",
+      "week": 16
+    },
+    {
+      "id": "401873151",
+      "date": "2026-12-27",
+      "teams": [
+        "New York Jets",
+        "New England Patriots"
+      ],
+      "scores": [
+        34,
+        0
+      ],
+      "home": "New York Jets",
+      "winner": "New York Jets",
+      "week": 16
+    },
+    {
+      "id": "401873152",
+      "date": "2026-12-27",
+      "teams": [
+        "Las Vegas Raiders",
+        "Tennessee Titans"
+      ],
+      "scores": [
+        16,
+        10
+      ],
+      "home": "Las Vegas Raiders",
+      "winner": "Las Vegas Raiders",
+      "week": 16
+    },
+    {
+      "id": "401873153",
+      "date": "2026-12-27",
+      "teams": [
+        "Kansas City Chiefs",
+        "San Francisco 49ers"
+      ],
+      "scores": [
+        20,
+        9
+      ],
+      "home": "Kansas City Chiefs",
+      "winner": "Kansas City Chiefs",
+      "week": 16
+    },
+    {
+      "id": "401873154",
+      "date": "2026-12-27",
+      "teams": [
+        "Dallas Cowboys",
+        "Jacksonville Jaguars"
+      ],
+      "scores": [
+        24,
+        30
+      ],
+      "home": "Dallas Cowboys",
+      "winner": "Jacksonville Jaguars",
       "week": 16
     }
   ]

@@ -1,19 +1,27 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-27T16:31:12.767Z",
+  "updatedAt": "2026-12-28T20:16:09.826Z",
   "teams": {
     "Milwaukee Bucks": {
       "abbr": "MIL",
       "short": "Bucks",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
       "wins": 5,
-      "losses": 27,
+      "losses": 28,
       "ties": 0
     },
     "Washington Wizards": {
       "abbr": "WSH",
       "short": "Wizards",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/wsh.png",
+      "wins": 12,
+      "losses": 21,
+      "ties": 0
+    },
+    "Brooklyn Nets": {
+      "abbr": "BKN",
+      "short": "Nets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
       "wins": 12,
       "losses": 20,
       "ties": 0
@@ -26,22 +34,6 @@
       "losses": 19,
       "ties": 0
     },
-    "Brooklyn Nets": {
-      "abbr": "BKN",
-      "short": "Nets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bkn.png",
-      "wins": 12,
-      "losses": 19,
-      "ties": 0
-    },
-    "Charlotte Hornets": {
-      "abbr": "CHA",
-      "short": "Hornets",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
-      "wins": 12,
-      "losses": 18,
-      "ties": 0
-    },
     "Chicago Bulls": {
       "abbr": "CHI",
       "short": "Bulls",
@@ -50,12 +42,12 @@
       "losses": 18,
       "ties": 0
     },
-    "Cleveland Cavaliers": {
-      "abbr": "CLE",
-      "short": "Cavaliers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
-      "wins": 14,
-      "losses": 17,
+    "Charlotte Hornets": {
+      "abbr": "CHA",
+      "short": "Hornets",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cha.png",
+      "wins": 13,
+      "losses": 18,
       "ties": 0
     },
     "Indiana Pacers": {
@@ -63,6 +55,14 @@
       "short": "Pacers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ind.png",
       "wins": 14,
+      "losses": 18,
+      "ties": 0
+    },
+    "Cleveland Cavaliers": {
+      "abbr": "CLE",
+      "short": "Cavaliers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
+      "wins": 15,
       "losses": 17,
       "ties": 0
     },
@@ -70,7 +70,7 @@
       "abbr": "NY",
       "short": "Knicks",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/ny.png",
-      "wins": 15,
+      "wins": 16,
       "losses": 16,
       "ties": 0
     },
@@ -78,16 +78,8 @@
       "abbr": "ORL",
       "short": "Magic",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/orl.png",
-      "wins": 16,
+      "wins": 17,
       "losses": 14,
-      "ties": 0
-    },
-    "Detroit Pistons": {
-      "abbr": "DET",
-      "short": "Pistons",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
-      "wins": 18,
-      "losses": 13,
       "ties": 0
     },
     "Atlanta Hawks": {
@@ -95,15 +87,15 @@
       "short": "Hawks",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/atl.png",
       "wins": 18,
-      "losses": 12,
+      "losses": 13,
       "ties": 0
     },
-    "Philadelphia 76ers": {
-      "abbr": "PHI",
-      "short": "76ers",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
-      "wins": 20,
-      "losses": 11,
+    "Detroit Pistons": {
+      "abbr": "DET",
+      "short": "Pistons",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/det.png",
+      "wins": 19,
+      "losses": 13,
       "ties": 0
     },
     "Miami Heat": {
@@ -111,6 +103,14 @@
       "short": "Heat",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mia.png",
       "wins": 20,
+      "losses": 12,
+      "ties": 0
+    },
+    "Philadelphia 76ers": {
+      "abbr": "PHI",
+      "short": "76ers",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phi.png",
+      "wins": 21,
       "losses": 11,
       "ties": 0
     },
@@ -127,7 +127,7 @@
       "short": "Kings",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sac.png",
       "wins": 4,
-      "losses": 25,
+      "losses": 26,
       "ties": 0
     },
     "LA Clippers": {
@@ -135,7 +135,7 @@
       "short": "Clippers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lac.png",
       "wins": 6,
-      "losses": 24,
+      "losses": 25,
       "ties": 0
     },
     "New Orleans Pelicans": {
@@ -150,16 +150,8 @@
       "abbr": "UTAH",
       "short": "Jazz",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
-      "wins": 8,
+      "wins": 9,
       "losses": 24,
-      "ties": 0
-    },
-    "Golden State Warriors": {
-      "abbr": "GS",
-      "short": "Warriors",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
-      "wins": 15,
-      "losses": 16,
       "ties": 0
     },
     "Phoenix Suns": {
@@ -170,19 +162,27 @@
       "losses": 16,
       "ties": 0
     },
+    "Golden State Warriors": {
+      "abbr": "GS",
+      "short": "Warriors",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "wins": 16,
+      "losses": 16,
+      "ties": 0
+    },
     "Portland Trail Blazers": {
       "abbr": "POR",
       "short": "Trail Blazers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
       "wins": 17,
-      "losses": 14,
+      "losses": 15,
       "ties": 0
     },
     "Oklahoma City Thunder": {
       "abbr": "OKC",
       "short": "Thunder",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/okc.png",
-      "wins": 17,
+      "wins": 18,
       "losses": 14,
       "ties": 0
     },
@@ -190,7 +190,7 @@
       "abbr": "DEN",
       "short": "Nuggets",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
-      "wins": 17,
+      "wins": 18,
       "losses": 12,
       "ties": 0
     },
@@ -207,7 +207,7 @@
       "short": "Timberwolves",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
       "wins": 21,
-      "losses": 11,
+      "losses": 12,
       "ties": 0
     },
     "Memphis Grizzlies": {
@@ -215,7 +215,7 @@
       "short": "Grizzlies",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/mem.png",
       "wins": 22,
-      "losses": 11,
+      "losses": 12,
       "ties": 0
     },
     "Houston Rockets": {
@@ -223,14 +223,14 @@
       "short": "Rockets",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/hou.png",
       "wins": 22,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     "Los Angeles Lakers": {
       "abbr": "LAL",
       "short": "Lakers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
-      "wins": 23,
+      "wins": 24,
       "losses": 8,
       "ties": 0
     },
@@ -238,7 +238,7 @@
       "abbr": "SA",
       "short": "Spurs",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/sa.png",
-      "wins": 27,
+      "wins": 28,
       "losses": 6,
       "ties": 0
     }
