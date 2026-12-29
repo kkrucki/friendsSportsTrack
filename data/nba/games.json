@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-27",
+  "throughDate": "2026-12-28",
   "games": [
     {
       "id": "401909088",
@@ -6778,6 +6778,62 @@
       ],
       "home": "Los Angeles Lakers",
       "winner": "Los Angeles Lakers"
+    },
+    {
+      "id": "401910207",
+      "date": "2026-12-28",
+      "teams": [
+        "Toronto Raptors",
+        "New Orleans Pelicans"
+      ],
+      "scores": [
+        108,
+        95
+      ],
+      "home": "Toronto Raptors",
+      "winner": "Toronto Raptors"
+    },
+    {
+      "id": "401910208",
+      "date": "2026-12-28",
+      "teams": [
+        "Boston Celtics",
+        "Cleveland Cavaliers"
+      ],
+      "scores": [
+        134,
+        120
+      ],
+      "home": "Boston Celtics",
+      "winner": "Boston Celtics"
+    },
+    {
+      "id": "401910209",
+      "date": "2026-12-28",
+      "teams": [
+        "Phoenix Suns",
+        "Golden State Warriors"
+      ],
+      "scores": [
+        110,
+        107
+      ],
+      "home": "Phoenix Suns",
+      "winner": "Phoenix Suns"
+    },
+    {
+      "id": "401910210",
+      "date": "2026-12-28",
+      "teams": [
+        "Denver Nuggets",
+        "Minnesota Timberwolves"
+      ],
+      "scores": [
+        101,
+        113
+      ],
+      "home": "Denver Nuggets",
+      "winner": "Minnesota Timberwolves"
     }
   ]
 }

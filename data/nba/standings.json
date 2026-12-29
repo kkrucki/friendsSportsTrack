@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "updatedAt": "2026-12-28T20:16:09.826Z",
+  "updatedAt": "2026-12-29T17:29:23.735Z",
   "teams": {
     "Milwaukee Bucks": {
       "abbr": "MIL",
@@ -30,7 +30,7 @@
       "abbr": "TOR",
       "short": "Raptors",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/tor.png",
-      "wins": 12,
+      "wins": 13,
       "losses": 19,
       "ties": 0
     },
@@ -63,7 +63,7 @@
       "short": "Cavaliers",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/cle.png",
       "wins": 15,
-      "losses": 17,
+      "losses": 18,
       "ties": 0
     },
     "New York Knicks": {
@@ -118,7 +118,7 @@
       "abbr": "BOS",
       "short": "Celtics",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/bos.png",
-      "wins": 23,
+      "wins": 24,
       "losses": 8,
       "ties": 0
     },
@@ -143,7 +143,7 @@
       "short": "Pelicans",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/no.png",
       "wins": 8,
-      "losses": 25,
+      "losses": 26,
       "ties": 0
     },
     "Utah Jazz": {
@@ -154,18 +154,18 @@
       "losses": 24,
       "ties": 0
     },
-    "Phoenix Suns": {
-      "abbr": "PHX",
-      "short": "Suns",
-      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
-      "wins": 15,
-      "losses": 16,
-      "ties": 0
-    },
     "Golden State Warriors": {
       "abbr": "GS",
       "short": "Warriors",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+      "wins": 16,
+      "losses": 17,
+      "ties": 0
+    },
+    "Phoenix Suns": {
+      "abbr": "PHX",
+      "short": "Suns",
+      "logo": "https://a.espncdn.com/i/teamlogos/nba/500/phx.png",
       "wins": 16,
       "losses": 16,
       "ties": 0
@@ -191,7 +191,7 @@
       "short": "Nuggets",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
       "wins": 18,
-      "losses": 12,
+      "losses": 13,
       "ties": 0
     },
     "Dallas Mavericks": {
@@ -206,7 +206,7 @@
       "abbr": "MIN",
       "short": "Timberwolves",
       "logo": "https://a.espncdn.com/i/teamlogos/nba/500/min.png",
-      "wins": 21,
+      "wins": 22,
       "losses": 12,
       "ties": 0
     },

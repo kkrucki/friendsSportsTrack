@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-27",
+  "throughDate": "2026-12-28",
   "games": [
     {
       "id": "401872656",
@@ -3601,6 +3601,21 @@
       ],
       "home": "Dallas Cowboys",
       "winner": "Jacksonville Jaguars",
+      "week": 16
+    },
+    {
+      "id": "401873155",
+      "date": "2026-12-28",
+      "teams": [
+        "Detroit Lions",
+        "New York Giants"
+      ],
+      "scores": [
+        17,
+        10
+      ],
+      "home": "Detroit Lions",
+      "winner": "Detroit Lions",
       "week": 16
     }
   ]
