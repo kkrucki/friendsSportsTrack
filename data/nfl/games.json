@@ -1,6 +1,6 @@
 {
   "season": "2026",
-  "throughDate": "2026-12-30",
+  "throughDate": "2026-12-31",
   "games": [
     {
       "id": "401872656",
@@ -3617,6 +3617,22 @@
       "home": "Detroit Lions",
       "winner": "Detroit Lions",
       "week": 16
+    },
+    {
+      "id": "401873156",
+      "date": "2026-12-31",
+      "teams": [
+        "Cincinnati Bengals",
+        "Baltimore Ravens"
+      ],
+      "scores": [
+        37,
+        30
+      ],
+      "home": "Cincinnati Bengals",
+      "winner": "Cincinnati Bengals",
+      "week": 17,
+      "detail": "Final/OT"
     }
   ]
 }
