@@ -1,6 +1,6 @@
 {
   "season": "2026-27",
-  "throughDate": "2026-12-31",
+  "throughDate": "2027-01-01",
   "games": [
     {
       "id": "401909088",
@@ -7170,6 +7170,90 @@
       ],
       "home": "Phoenix Suns",
       "winner": "Phoenix Suns"
+    },
+    {
+      "id": "401910235",
+      "date": "2027-01-01",
+      "teams": [
+        "Washington Wizards",
+        "San Antonio Spurs"
+      ],
+      "scores": [
+        101,
+        120
+      ],
+      "home": "Washington Wizards",
+      "winner": "San Antonio Spurs"
+    },
+    {
+      "id": "401910236",
+      "date": "2027-01-01",
+      "teams": [
+        "Detroit Pistons",
+        "Orlando Magic"
+      ],
+      "scores": [
+        119,
+        104
+      ],
+      "home": "Detroit Pistons",
+      "winner": "Detroit Pistons"
+    },
+    {
+      "id": "401910237",
+      "date": "2027-01-01",
+      "teams": [
+        "Toronto Raptors",
+        "LA Clippers"
+      ],
+      "scores": [
+        130,
+        95
+      ],
+      "home": "Toronto Raptors",
+      "winner": "Toronto Raptors"
+    },
+    {
+      "id": "401910238",
+      "date": "2027-01-01",
+      "teams": [
+        "Milwaukee Bucks",
+        "Philadelphia 76ers"
+      ],
+      "scores": [
+        101,
+        113
+      ],
+      "home": "Milwaukee Bucks",
+      "winner": "Philadelphia 76ers"
+    },
+    {
+      "id": "401910239",
+      "date": "2027-01-01",
+      "teams": [
+        "Houston Rockets",
+        "Dallas Mavericks"
+      ],
+      "scores": [
+        104,
+        114
+      ],
+      "home": "Houston Rockets",
+      "winner": "Dallas Mavericks"
+    },
+    {
+      "id": "401910240",
+      "date": "2027-01-01",
+      "teams": [
+        "Utah Jazz",
+        "Boston Celtics"
+      ],
+      "scores": [
+        107,
+        121
+      ],
+      "home": "Utah Jazz",
+      "winner": "Boston Celtics"
     }
   ]
 }
